@@ -1,0 +1,1293 @@
+{
+  'status': 'ok',
+  'totalResults': 696,
+  'articles': [
+    {
+      'source': {
+        'id': None,
+        'name': 'Gizmodo.com'
+      },
+      'author': 'Riley Gutiérrez McDermid',
+      'title': 'Tesla Will Use A Powerful New Weapon in AI Race',
+      'description': 'The move may be a way for Tesla to boost its Chinese deliveries, which dropped 8.4% from December to June.',
+      'url': 'https://gizmodo.com/tesla-deepseek-ai-2000646701',
+      'urlToImage': 'https://gizmodo.com/app/uploads/2021/03/ezntqfctkaexlh6uqrz2.jpg',
+      'publishedAt': '2025-08-22T10:34:19Z',
+      'content': 'Tesla Inc. will partner up with AI darlings DeepSeek and Bytedance Ltd.s Doubao on new tools in its cars in China, according to a document uploaded to Teslas official website.\r\nBloomberg reports that… [+2088 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Badar Shaikh',
+      'title': "Elon Musk Says $150K Investment In Tesla 'Probably' Makes You A Millionaire",
+      'description': "Tesla Inc. (NASDAQ:TSLA) CEO Elon Musk thinks investing $150,000 in the EV giant's stock could yield high returns for the investor. Check out the latest...",
+      'url': 'https://finance.yahoo.com/news/elon-musk-says-150k-investment-213114763.html',
+      'urlToImage': 'https://media.zenfs.com/en/benzinga_79/64f1f1c2be7c332267a1294873c74b50',
+      'publishedAt': '2025-08-06T21:31:14Z',
+      'content': "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\r\nTesla Inc. (NASDAQ:TSLA) CEO Elon Musk thinks investing $150,000 in the EV giant's stock could yi… [+1685 chars]"
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Jim Edwards',
+      'title': 'Tech stocks head south as investors see that growth in AI may not be limitless',
+      'description': 'Nividia, Marvell Technology, and Super Micro Computer Inc., all showed unexpected weakness in August.',
+      'url': 'https://finance.yahoo.com/news/tech-stocks-head-south-investors-105513789.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/2dwtL6aAAPgNfIXdxwhY3w--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD03NzE-/https://media.zenfs.com/en/fortune_175/9cca3fc188ec2bf651a73a886d6235a5',
+      'publishedAt': '2025-09-01T10:55:13Z',
+      'content': '<ul><li>Tech stocks declined in August as investors questioned the limits to the growth of AI companies. Nvidia, Marvell Technology, and Super Micro Computer Inc. all underperformed the broader marke… [+3231 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Gizmodo.com'
+      },
+      'author': 'Matt Novak',
+      'title': 'Tesla and Elon Musk Sued by Shareholders Who Say Robotaxis Violate Traffic Laws',
+      'description': 'The Tesla Robotaxi still has a human babysitter.',
+      'url': 'https://gizmodo.com/tesla-and-elon-musk-sued-by-shareholders-who-say-robotaxis-violate-traffic-laws-2000639086',
+      'urlToImage': 'https://gizmodo.com/app/uploads/2025/08/tesla-robotaxi-2025-1200x675.jpg',
+      'publishedAt': '2025-08-05T18:25:50Z',
+      'content': 'Tesla shareholders filed a lawsuit in federal court Monday against both the EV company and CEO Elon Musk, alleging they made “materially false and misleading statements” about the safety of their rob… [+4115 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'KTLA Los Angeles'
+      },
+      'author': 'Vivian Chow',
+      'title': 'Semi-truck carrying Teslas catches fire, shutting down 5 Freeway in Los Angeles',
+      'description': 'Roads along the 5 Freeway in Sylmar were shut down after a semi-truck carrying Tesla vehicles was engulfed in flames Saturday. Los Angeles Fire Department...',
+      'url': 'https://ktla.com/news/local-news/semi-truck-catches-on-fire-shutting-down-5-freeway-in-sylmar/',
+      'urlToImage': 'https://media.zenfs.com/en/ktla_articles_362/cb0b7e8813df7e364211182c794578dd',
+      'publishedAt': '2025-08-17T03:27:14Z',
+      'content': 'Roads along the 5 Freeway in Sylmar were shut down after a semi-truck carrying Tesla vehicles was engulfed in flames Saturday.\r\nLos Angeles Fire Department crews responded to the southbound lanes, ju… [+1566 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Slashdot.org'
+      },
+      'author': 'BeauHD',
+      'title': 'China Urges Firms To Avoid Nvidia H20 Chips After Trump Resumes Sales',
+      'description': "An anonymous reader quotes a report from Bloomberg: Beijing has urged local companies to avoid using Nvidia's H20 processors, particularly for government-related purposes, complicating the chipmaker's return to China after the Trump administration reversed an…",
+      'url': 'https://slashdot.org/story/25/08/12/2011252/china-urges-firms-to-avoid-nvidia-h20-chips-after-trump-resumes-sales',
+      'urlToImage': 'https://a.fsdn.com/sd/topics/china_64.png',
+      'publishedAt': '2025-08-12T20:40:00Z',
+      'content': "Beijing has urged local companies to avoid using Nvidia's H20 processors, particularly for government-related purposes, complicating the chipmaker's return to China after the Trump administration rev… [+3112 chars]"
+    },
+    {
+      'source': {
+        'id': 'business-insider',
+        'name': 'Business Insider'
+      },
+      'author': 'Bryan Metzger',
+      'title': "Elon Musk's America Party is nowhere to be seen 1 month later",
+      'description': 'Musk hasn\'t taken key steps to establish a new party, and he gave millions to the GOP just days before he said he would launch the "America Party."',
+      'url': 'https://www.businessinsider.com/elon-musk-america-party-status-one-month-later-2025-8',
+      'urlToImage': 'https://i.insider.com/6894f770194a2d49b8ae323c?width=1200&format=jpeg',
+      'publishedAt': '2025-08-09T09:55:01Z',
+      'content': 'Musk has yet to take key steps to establish a new party, and he was giving millions to the GOP just days before he said he would launch the "America Party."Robin Legrand/AFP via Getty Images\r\n<ul><li… [+3153 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Gizmodo.jp'
+      },
+      'author': '岩田リョウコ',
+      'title': 'EV充電するときは、有害物質を避けるために離れたほうがいいみたい',
+      'description': 'Image:Shutterstockまさかの理由だった！電気自動車をお持ちの方、充電するときはあまり近くに立たない方がいいかもしれません。新しい研究によると、電気自動車の急速充電器周辺の空気には、通常の都市部の大気の約2倍の危険な微小粒子（PM2.5）が含まれていることが分かりました。カリフォルニア大学ロサンゼルス校の研究チームは、ロサンゼルス都市圏の50基の充電器（Teslaのスーパーチャージャ',
+      'url': 'https://www.gizmodo.jp/2025/08/ev-quick-chargers-emit-harmful-substances.html',
+      'urlToImage': 'https://media.loom-app.com/gizmodo/dist/images/2025/08/27/shutterstock_2369856367.jpg?w=1280&h=630&f=jpg',
+      'publishedAt': '2025-08-27T05:00:00Z',
+      'content': 'Copyright © Mediagene Inc. All Rights Reserved.'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': '36kr.com'
+      },
+      'author': None,
+      'title': '2025年8月总票房破20亿元',
+      'description': '据网络平台数据，8月8日22时40分，2025年8月总票房破20亿元，《南京照相馆》《浪浪山小妖怪》《戏台》分列前三位。',
+      'url': 'https://36kr.com/newsflashes/3414922067971716',
+      'urlToImage': 'https://img.36krcdn.com/20191024/v2_1571894049839_img_jpg',
+      'publishedAt': '2025-08-09T01:18:22Z',
+      'content': 'Tesla Robotaxi LLCUber Technologies Inc.Lyft Inc.91\r\n16'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Sanmit Amin',
+      'title': 'Wedbush Keeps Tesla (TSLA) Outperform, Expects a Huge Upside',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one of the best battery tech stocks to buy right now. Wedbush analyst Daniel Ives is very positive about Tesla, Inc...',
+      'url': 'https://finance.yahoo.com/news/wedbush-keeps-tesla-tsla-outperform-040630134.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/11c7ac85f26fcb755f9782d181485984',
+      'publishedAt': '2025-08-10T04:06:30Z',
+      'content': 'Tesla, Inc. (NASDAQ:TSLA) is one of the best battery tech stocks to buy right now. Wedbush analyst Daniel Ives is very positive about Tesla, Inc. (NASDAQ:TSLA) and thinks the company has a strong fut… [+1985 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Biztoc.com'
+      },
+      'author': 'benzinga.com',
+      'title': "Tesla Insiders Have Unloaded More Than 50% Equity In Elon Musk's EV Giant Over The Last Year: Report",
+      'description': 'Tesla Inc. (NASDAQ:TSLA) insiders, including members of the board of directors, have reportedly sold more than 50% equity in the company.\nTesla Insiders Sold A Big Chunk Of Equity \nSeveral key figures within Tesla, excluding Elon Musk, sold almost half their …',
+      'url': 'https://biztoc.com/x/7ab3ca0382f6479b',
+      'urlToImage': 'https://biztoc.com/cdn/7ab3ca0382f6479b_s.webp',
+      'publishedAt': '2025-08-19T08:29:56Z',
+      'content': 'Tesla Inc. (NASDAQ:TSLA) insiders, including members of the board of directors, have reportedly sold more than 50% equity in the company.Tesla Insiders Sold A Big Chunk Of Equity Several key figures … [+139 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': '36kr.com'
+      },
+      'author': None,
+      'title': '特斯拉获批德州网约车牌照 为Robotaxi运营铺平道路',
+      'description': '特斯拉已在德克萨斯州获得网约车牌照，为这家电动汽车制造商根据该州自动驾驶汽车新规运营其自动驾驶出租车服务铺平道路。Tesla Robotaxi LLC现已被德州许可和监管部门列入持牌交通网络公司，加入Uber Technologies Inc.、Lyft Inc.等公司的行列。这项牌照已成必需，因为该州9月1日生效的新法对自动驾驶网约车实施的监管与人类司机驾驶网约车等同。（财联社）',
+      'url': 'https://36kr.com/newsflashes/3414912319524482',
+      'urlToImage': 'https://img.36krcdn.com/20191024/v2_1571894049839_img_jpg',
+      'publishedAt': '2025-08-09T01:08:26Z',
+      'content': '8820250.9%4-0.2%2.7%202511%20254\r\n2'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Biztoc.com'
+      },
+      'author': 'benzinga.com',
+      'title': 'Rivian To Build $5 Billion Georgia Plant, Tesla Offers $0 Down Leases, BYD EV Sales Jump 30% —Mobility This Week',
+      'description': 'The past week in the tech world was a rollercoaster ride, with major players like Alphabet Inc., Tesla Inc. and Rivian Automotive Inc. making headlines. From skepticism over Tesla’s Robotaxi to Rivian’s factory groundbreaking, here’s a quick recap of the top …',
+      'url': 'https://biztoc.com/x/edcf73cec5f330af',
+      'urlToImage': 'https://biztoc.com/cdn/edcf73cec5f330af_s.webp',
+      'publishedAt': '2025-08-24T13:11:01Z',
+      'content': 'The past week in the tech world was a rollercoaster ride, with major players like Alphabet Inc., Tesla Inc. and Rivian Automotive Inc. making headlines. From skepticism over Teslas Robotaxi to Rivian… [+135 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Biztoc.com'
+      },
+      'author': 'benzinga.com',
+      'title': "Elon Musk Seeks To Power British Homes And Businesses Amid Tesla's Dwindling EV Sales",
+      'description': 'Tesla Inc. (NASDAQ:TSLA) has applied for a license to supply electricity to homes and businesses in the U.K., potentially disrupting the current energy market.\nTesla Seeks UK Power License To Rival Energy Giants\nThe Elon Musk-led company has submitted an appl…',
+      'url': 'https://biztoc.com/x/33b78eb16cfc5394',
+      'urlToImage': 'https://biztoc.com/cdn/33b78eb16cfc5394_s.webp',
+      'publishedAt': '2025-08-11T08:01:54Z',
+      'content': 'Tesla Inc. (NASDAQ:TSLA) has applied for a license to supply electricity to homes and businesses in the U.K., potentially disrupting the current energy market.Tesla Seeks UK Power License To Rival En… [+142 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Biztoc.com'
+      },
+      'author': 'benzinga.com',
+      'title': "Elon Musk's $29 Billion Tesla Pay Package Sparks Investor Revolt As Major Shareholder Group Demands NASDAQ Probe",
+      'description': "The SOC Investment Group has called for a formal investigation by NASDAQ into Tesla Inc. (NASDAQ:TSLA) regarding a recent $29 billion equity grant to CEO Elon Musk.\nTesla Faces Scrutiny Over Musk's New Pay Package Rules\nThe SOC Group, formerly CtW Investment …",
+      'url': 'https://biztoc.com/x/66df19c241a80cba',
+      'urlToImage': 'https://biztoc.com/cdn/66df19c241a80cba_s.webp',
+      'publishedAt': '2025-08-21T08:21:12Z',
+      'content': "The SOC Investment Group has called for a formal investigation by NASDAQ into Tesla Inc. (NASDAQ:TSLA) regarding a recent $29 billion equity grant to CEO Elon Musk.Tesla Faces Scrutiny Over Musk's Ne… [+146 chars]"
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Biztoc.com'
+      },
+      'author': 'benzinga.com',
+      'title': "Elon Musk's Wealth Takes More Than $60 Billion Hit In 2025, As Bill Gates Also Sees Huge Losses—But One Of Them Has Been Donating His Entire Fortune",
+      'description': 'Elon Musk‘s fortune has taken a massive hit in 2025, losing over $60 billion, with his net worth shrinking amid Tesla Inc.’s (NASDAQ:TSLA) struggles, while Bill Gates, the second billionaire to see a similar decline, has committed to giving away his entire fo…',
+      'url': 'https://biztoc.com/x/841844535f20320e',
+      'urlToImage': 'https://biztoc.com/cdn/841844535f20320e_s.webp',
+      'publishedAt': '2025-08-09T08:50:47Z',
+      'content': 'Elon Musks fortune has taken a massive hit in 2025, losing over $60 billion, with his net worth shrinking amid Tesla Inc.s (NASDAQ:TSLA) struggles, while Bill Gates, the second billionaire to see a s… [+143 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Biztoc.com'
+      },
+      'author': 'benzinga.com',
+      'title': "Elon Musk's 'Right-Hand Man' Dumps 82% Of Tesla Stake Since 2023 — Gordon Johnson Flags 'Alarming' Insider Sell-Off",
+      'description': 'Tesla Inc. (NASDAQ:TSLA) Senior Vice President Xiaotong Zhu, also known as Tom Zhu has divested more than 82% of his Tesla holdings since 2023, raising concerns about insider confidence as CEO Elon Musk simultaneously threatens short sellers with “obliteratio…',
+      'url': 'https://biztoc.com/x/46a27b9c894cf535',
+      'urlToImage': 'https://biztoc.com/cdn/46a27b9c894cf535_s.webp',
+      'publishedAt': '2025-08-16T05:26:09Z',
+      'content': 'Tesla Inc. (NASDAQ:TSLA) Senior Vice President Xiaotong Zhu, also known as Tom Zhu has divested more than 82% of his Tesla holdings since 2023, raising concerns about insider confidence as CEO Elon M… [+140 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Olhardigital.com.br'
+      },
+      'author': 'Alessandro Di Lorenzo',
+      'title': 'Tesla demite funcionários da Gigafactory Texas, sede global da empresa',
+      'description': 'O local é o principal centro de operações da Tesla, além de ser um dos símbolos do momento de crise vivido pela empresa\nO post Tesla demite funcionários da Gigafactory Texas, sede global da empresa apareceu primeiro em Olhar Digital.',
+      'url': 'https://olhardigital.com.br/2025/09/01/carros-e-tecnologia/tesla-demite-funcionarios-da-gigafactory-texas-sede-global-da-empresa/',
+      'urlToImage': 'https://olhardigital.com.br/wp-content/uploads/2025/06/Captura-de-tela-2025-06-18-121335.png',
+      'publishedAt': '2025-09-01T16:34:32Z',
+      'content': 'A Gigafactory Texas é considerada a sede global da Tesla. Este é o principal centro de operações da empresa de Elon Musk, além de um dos mais importantes centros de produção de carros elétricos como … [+1978 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Syeda Seirut Javed',
+      'title': 'Jim Cramer Says “Tesla’s Morphing Right Now”',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one of the stocks on Jim Cramer’s radar. When a caller asked about the company during the lightning round, Cramer commented: “Oh...',
+      'url': 'https://finance.yahoo.com/news/jim-cramer-says-tesla-morphing-034905949.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/NYVugmIFp04api1x0MwP5A--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD03MjM-/https://media.zenfs.com/en/insidermonkey.com/29a6aea20a7c867bec3078256880ee1c',
+      'publishedAt': '2025-08-08T03:49:05Z',
+      'content': 'Tesla, Inc. (NASDAQ:TSLA) is one of the stocks on Jim Cramers radar. When a caller asked about the company during the lightning round, Cramer commented:\r\nOh, hey, look, youre fine in Tesla. Teslas mo… [+1556 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ghazal Ahmed',
+      'title': 'Tesla (TSLA) Stock: Barclays Reiterates Equal Weight, Cites Robotaxi Permit Delays',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one the AI Stocks Analysts Are Watching Closely. On August 18, Barclays reiterated the stock as “Equal Weight” stating that it...',
+      'url': 'https://finance.yahoo.com/news/tesla-tsla-stock-barclays-reiterates-225143430.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/f605d006edcc6d4452a5aef69b1a7127',
+      'publishedAt': '2025-08-20T22:51:43Z',
+      'content': 'Tesla, Inc.\xa0(NASDAQ:TSLA) is one the AI Stocks Analysts Are Watching Closely.\xa0On August 18, Barclays reiterated the stock as Equal Weight stating that it sees a lengthy permitting process for Teslas … [+1346 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ghazal Ahmed',
+      'title': 'Tesla (TSLA) Faces Market Share Loss in Europe but Wins Praise for AI Advances',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one of the AI Stocks Investors Should Keep on Their Radar. On August 29, Bank of America reiterated the stock as “Neutral...',
+      'url': 'https://finance.yahoo.com/news/tesla-tsla-faces-market-share-043146341.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/irfFdYMDLm5LQfL5H3ct7g--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzM-/https://media.zenfs.com/en/insidermonkey.com/812834c09c10ce2fef733674d845b175',
+      'publishedAt': '2025-09-01T04:31:46Z',
+      'content': 'Tesla, Inc.\xa0(NASDAQ:TSLA) is one of the AI Stocks Investors Should Keep on Their Radar.\xa0On August 29, Bank of America reiterated the stock as Neutral stating that European Tesla registrations remain … [+1199 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ghazal Ahmed',
+      'title': 'Piper Sandler Reiterates Overweight on Tesla (TSLA), Sets $400 Price Target',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is a Must-Watch AI Stock on Wall Street. On August 29, Piper Sandler analyst Alexander Potter reiterated an Overweight rating on...',
+      'url': 'https://finance.yahoo.com/news/piper-sandler-reiterates-overweight-tesla-124636762.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/6w2fMkSQmii03b3ltpWgjA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzM-/https://media.zenfs.com/en/insidermonkey.com/15501903159caa93ab61f8cbcdb9a048',
+      'publishedAt': '2025-09-03T12:46:36Z',
+      'content': 'Tesla, Inc.\xa0(NASDAQ:TSLA) is a\xa0Must-Watch AI Stock on Wall Street.\xa0On August 29, Piper Sandler analyst Alexander Potter reiterated an Overweight rating on the stock with a $400.00 price target. The r… [+2323 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ghazal Ahmed',
+      'title': 'Tesla (TSLA) Faces Brand Headwinds, But Analysts Stay Confident',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one of the Trending AI Stocks on Wall Street. On August 4, Morgan Stanley analyst Adam Jonas reiterated an Overweight rating on ...',
+      'url': 'https://finance.yahoo.com/news/tesla-tsla-faces-brand-headwinds-112157436.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/98a64c7bd4d70dbd9748849d899a46a7',
+      'publishedAt': '2025-08-06T11:21:57Z',
+      'content': 'Tesla, Inc.\xa0(NASDAQ:TSLA) is one of the Trending AI Stocks on Wall Street.\xa0On August 4, Morgan Stanley analyst Adam Jonas reiterated an Overweight rating on the stock with a $410.00 price target.\r\nAc… [+1372 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ghazal Ahmed',
+      'title': 'Piper Sandler: Tesla (TSLA) Jury Ruling Is No Reason to Panic',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one of the AI Stocks Analysts Are Watching Closely. On August 4, Piper Sandler analyst Alexander Potter reiterated an...',
+      'url': 'https://finance.yahoo.com/news/piper-sandler-tesla-tsla-jury-182019579.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/ZTwZLGHZJxoCUpsfn_ogIg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/insidermonkey.com/966f65cad2c338ebe39cb38cdce84d84',
+      'publishedAt': '2025-08-05T18:20:19Z',
+      'content': 'Tesla, Inc.\xa0(NASDAQ:TSLA) is one of the AI Stocks Analysts Are Watching Closely.\xa0On August 4, Piper Sandler analyst Alexander Potter reiterated an "Overweight" rating on the stock with a $400.00 pric… [+1475 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ghazal Ahmed',
+      'title': 'Why Tesla (TSLA) Is Scaling Back In-House Chips and Teaming Up With Nvidia',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one the AI Stocks Investors Are Watching Closely. On August 11, Morgan Stanley maintained the stock as Overweight and also...',
+      'url': 'https://finance.yahoo.com/news/why-tesla-tsla-scaling-back-231027553.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/NYVugmIFp04api1x0MwP5A--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD03MjM-/https://media.zenfs.com/en/insidermonkey.com/29a6aea20a7c867bec3078256880ee1c',
+      'publishedAt': '2025-08-15T23:10:27Z',
+      'content': 'Tesla, Inc.\xa0(NASDAQ:TSLA) is one the AI Stocks Investors Are Watching Closely.\xa0On August 11, Morgan Stanley maintained the stock as Overweight and also reiterated it as its top pick.\r\nThe firm highli… [+1169 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Maham Fatima',
+      'title': 'Tesla’s Board Approves New $30B Pay Package for Elon Musk Amid Legal Battle',
+      'description': 'Tesla Inc. (NASDAQ:TSLA) is one of the most profitable growth stocks to buy according to billionaires. On August 4, Tesla’s board of directors awarded CEO...',
+      'url': 'https://finance.yahoo.com/news/tesla-board-approves-30b-pay-164009140.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/06c35e6c22c754f4f2fb57a268c2c567',
+      'publishedAt': '2025-08-07T16:40:09Z',
+      'content': 'Tesla Inc. (NASDAQ:TSLA) is one of the most profitable growth stocks to buy according to billionaires. On August 4, Teslas board of directors awarded CEO Elon Musk an interim compensation package wor… [+1680 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Chris Katje',
+      'title': "Tesla Stock 'Could Fall 90% Tomorrow,' Fund Manager Still Won't Buy — Here's Where He's Investing Instead",
+      'description': 'Tesla Inc (NASDAQ:TSLA) stock has fallen 8% year-to-date in 2025 and some investors and analysts believe the stock remains overvalued with more room to fall....',
+      'url': 'https://finance.yahoo.com/news/tesla-stock-could-fall-90-104609333.html',
+      'urlToImage': 'https://media.zenfs.com/en/benzinga_79/418f756281c7004403691d3d15113789',
+      'publishedAt': '2025-08-27T10:46:09Z',
+      'content': 'Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\r\nTesla Inc (NASDAQ:TSLA) stock has fallen 8% year-to-date in 2025 and some investors and analysts … [+4310 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Windows Central'
+      },
+      'author': 'kevinokemwa@outlook.com (Kevin Okemwa) , Kevin Okemwa',
+      'title': '“People Have Been Trying for 50 Years”: Elon Musk Warns OpenAI Is Going to Eat Microsoft Alive After GPT-5 Launch — But Sam Altman and Satya Nadella Are Unfazed',
+      'description': 'Elon Musk seemingly thinks Microsoft is setting itself up for failure with its continued investment in OpenAI following the launch of the much-anticipated GPT-5 model.',
+      'url': 'https://www.windowscentral.com/artificial-intelligence/people-have-been-trying-for-50-years-elon-musk-warns-openai-is-going-to-eat-microsoft-alive-after-gpt-5-launch-but-sam-altman-and-satya-nadella-are-unfazed',
+      'urlToImage': 'https://cdn.mos.cms.futurecdn.net/bUsBWRM4Wj2iFT7JBstEbZ.jpg',
+      'publishedAt': '2025-08-08T19:18:53Z',
+      'content': "Tesla CEO Elon Musk is arguably the harshest critic of Microsoft and OpenAI's multi-billion-dollar partnership. After stepping down from the ChatGPT maker's board in 2018, the billionaire has filed t… [+3779 chars]"
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Biztoc.com'
+      },
+      'author': '247wallst.com',
+      'title': 'Tesla (NASDAQ: TSLA) Bull, Base and Bear Price Prediction and Forecast',
+      'description': 'Shares of Tesla Inc. (NASDAQ:TSLA) lost 1.45% over the past five trading sessions after gaining 3.05% over the prior five. Over the past month, the stock is up 10.32% despite the company reporting expectedly poor Q2 financials. TSLA remains down more than 22%…',
+      'url': 'https://biztoc.com/x/9475d919b0413916',
+      'urlToImage': 'https://biztoc.com/cdn/950/og.png',
+      'publishedAt': '2025-09-02T12:52:16Z',
+      'content': 'Shares of Tesla Inc. (NASDAQ:TSLA) lost 1.45% over the past five trading sessions after gaining 3.05% over the prior five. Over the past month, the stock is up 10.32% despite the company reporting ex… [+146 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Biztoc.com'
+      },
+      'author': '247wallst.com',
+      'title': 'Tesla (NASDAQ: TSLA) Bull, Base and Bear Price Prediction and Forecast',
+      'description': 'Shares of Tesla Inc. (NASDAQ:TSLA) lost 6.07% over the past five trading sessions in the wake of the EV maker reporting expectedly poor Q2 financials. The stock remains down nearly 29% from its year-to-date high on Jan. 15, and since hitting its all-time high…',
+      'url': 'https://biztoc.com/x/1649d545b0b60cc9',
+      'urlToImage': 'https://biztoc.com/cdn/950/og.png',
+      'publishedAt': '2025-08-04T15:46:53Z',
+      'content': 'Shares of Tesla Inc. (NASDAQ:TSLA) lost 6.07% over the past five trading sessions in the wake of the EV maker reporting expectedly poor Q2 financials. The stock remains down nearly 29% from its year-… [+145 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Biztoc.com'
+      },
+      'author': 'benzinga.com',
+      'title': "Kimbal Musk Defends Brother Elon's $29 Billion Tesla Pay Deal, Says CEO 'Deserves To Be Paid' After Years With Zero Salary",
+      'description': 'On Friday, Tesla Inc. (NASDAQ:TSLA) board member Kimbal Musk defended CEO and his brother Elon Musk\'s newly approved $29 billion pay package, arguing that his brother "deserves to be paid" after years without compensation, even as the deal faces mounting scru…',
+      'url': 'https://biztoc.com/x/433498418bdba5b5',
+      'urlToImage': 'https://biztoc.com/cdn/433498418bdba5b5_s.webp',
+      'publishedAt': '2025-08-23T05:42:13Z',
+      'content': 'On Friday, Tesla Inc. (NASDAQ:TSLA) board member Kimbal Musk defended CEO and his brother Elon Musk\'s newly approved $29 billion pay package, arguing that his brother "deserves to be paid" after year… [+145 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ghazal Ahmed',
+      'title': 'Tesla (TSLA) Expands Model Y Lineup in China Amid Intensifying EV Competition',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one of the Trending AI Stocks in Focus This Week. On August 19, Reuters reported that Tesla has started accepting orders for its...',
+      'url': 'https://finance.yahoo.com/news/tesla-tsla-expands-model-y-230339544.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/8c0Dj_UvLcXMqNHDqQJtog--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzM-/https://media.zenfs.com/en/insidermonkey.com/68a7fe3ab969d9a9ded16d16bcaed51a',
+      'publishedAt': '2025-08-20T23:03:39Z',
+      'content': 'Tesla, Inc.\xa0(NASDAQ:TSLA) is one of the Trending AI Stocks in Focus This Week.\xa0On August 19,\xa0Reuters\xa0reported that Tesla has started accepting orders for its new Model Y L in China. As shown on the w… [+1518 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Barchart.com'
+      },
+      'author': 'Sohini Mondal',
+      'title': 'Is Tesla Stock Underperforming the Nasdaq?',
+      'description': 'As Tesla has lagged behind the broader Nasdaq Composite over the past year, Wall Street analysts remain cautious about the stock’s prospects.',
+      'url': 'https://www.barchart.com/story/news/34482130/is-tesla-stock-underperforming-the-nasdaq',
+      'urlToImage': 'https://media.zenfs.com/en/barchart_com_477/b2e22199ba6dcf5e8f8124433ab1030c',
+      'publishedAt': '2025-08-29T13:58:31Z',
+      'content': 'With a market cap of\xa0$1.1 trillion, Tesla, Inc. (TSLA) is the leading electric vehicle manufacturer in the United States, holding about 70% of the EV market with its flagship Model 3 as the top-selli… [+2098 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Snopes.com'
+      },
+      'author': 'Joey Esposito',
+      'title': "Mick Jagger rejected Musk's $500M Tesla endorsement deal?",
+      'description': 'Rolling Stones front man Mick Jagger rejected a $500 million endorsement deal from Elon Musk’s Tesla.',
+      'url': 'https://www.snopes.com//fact-check/mick-jagger-tesla-musk-endorsement/',
+      'urlToImage': 'https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2025/08/mickjaggertesla.png',
+      'publishedAt': '2025-08-21T18:47:00Z',
+      'content': 'Claim:\r\nRolling Stones front man Mick Jagger rejected a $500 million endorsement deal from Elon Musks Tesla. \r\nA rumor circulating on social media in August 2025 claimed legendary rocker and Rolling … [+3476 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ghazal Ahmed',
+      'title': 'Guggenheim Reiterates Sell on Tesla (TSLA) Despite FSD and Robotaxi Updates',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one the AI Stocks Analysts Are Watching Closely. On August 12, Guggenheim analyst Ronald Jewsikow reiterated a Sell rating on...',
+      'url': 'https://finance.yahoo.com/news/guggenheim-reiterates-sell-tesla-tsla-230626944.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/98a64c7bd4d70dbd9748849d899a46a7',
+      'publishedAt': '2025-08-14T23:06:26Z',
+      'content': 'Tesla, Inc.\xa0(NASDAQ:TSLA) is one the AI Stocks Analysts Are Watching Closely.\xa0On August 12, Guggenheim analyst Ronald Jewsikow reiterated a Sell rating on the stock with a $175.00 price target. The f… [+2055 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Chris Katje',
+      'title': "Tesla's Struggles In China Come At Bad Time: Electric Vehicles Hit 51% Market Share In Most Populous Country",
+      'description': "Tesla Inc (NASDAQ:TSLA) is struggling with sales demand in several territories around the world, including China. A new report suggests that Tesla's declines...",
+      'url': 'https://finance.yahoo.com/news/teslas-struggles-china-come-bad-204309556.html',
+      'urlToImage': 'https://media.zenfs.com/en/Benzinga/41370fae9147b9016d5f601a2e5cc527',
+      'publishedAt': '2025-08-29T20:43:09Z',
+      'content': "Tesla Inc (NASDAQ:TSLA) is struggling with sales demand in several territories around the world, including China. A new report suggests that Tesla's declines in China may have arrived at a particular… [+2416 chars]"
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Chris Katje',
+      'title': 'Tesla Model Y In Trouble In China? Sales Data Show Rival Quickly Taking Over',
+      'description': 'Tesla Inc. (NASDAQ:TSLA) continues to see sales pressure for its electric vehicles in the Chinese market. A new report indicates that the introduction of a...',
+      'url': 'https://finance.yahoo.com/news/tesla-model-y-trouble-china-193101000.html',
+      'urlToImage': 'https://media.zenfs.com/en/Benzinga/26d5a17fd8fe892c95425354b29a1b4a',
+      'publishedAt': '2025-08-27T19:31:01Z',
+      'content': 'Tesla Inc. (NASDAQ:TSLA) continues to see sales pressure for its electric vehicles in the Chinese market. A new report indicates that the introduction of a new vehicle from a growing rival in the reg… [+3724 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Windows Central'
+      },
+      'author': 'kevinokemwa@outlook.com (Kevin Okemwa) , Kevin Okemwa',
+      'title': 'Meet Macrohard, Elon Musk’s AI simulation of Microsoft, focused solely on AI software development — "It’s a tongue-in-cheek name, but the project is very real!”',
+      'description': 'Elon Musk is looking to build a "purely software AI company" to rival Microsoft. The executive further indicated that it wouldn\'t be hard to simulate a carbon copy of the software giant because it doesn\'t manufacture any hardware.',
+      'url': 'https://www.windowscentral.com/microsoft/meet-macrohard-elon-musks-ai-simulation-of-microsoft-focused-solely-on-ai-software-development-its-a-tongue-in-cheek-name-but-the-project-is-very-real',
+      'urlToImage': 'https://cdn.mos.cms.futurecdn.net/esg3YfoSGrnKEAPQLmPxWE.jpg',
+      'publishedAt': '2025-08-23T12:57:00Z',
+      'content': 'Elon Musk is doubling down on his efforts in the generative AI landscape. On top of his xAI company, which recently acquired X (formerly Twitter) for $33 billion, the billionaire announced plans to b… [+5316 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Reuters',
+      'title': 'Tesla starts taking orders for its new Model Y L in China from around $47,200',
+      'description': 'BEIJING (Reuters) -Tesla Inc started accepting orders for its new Model Y L in China on Tuesday with a starting price of 339,000 yuan ($47,184), its website ...',
+      'url': 'https://ca.finance.yahoo.com/news/tesla-launches-model-y-l-001921990.html',
+      'urlToImage': 'https://media.zenfs.com/en/reuters.com/0b814923c88ae5a191c79091b26f934d',
+      'publishedAt': '2025-08-19T00:19:21Z',
+      'content': 'BEIJING (Reuters) -Tesla Inc started accepting orders for its new Model Y L in China on Tuesday with a starting price of 339,000 yuan ($47,184), its website showed, as it refreshes its line-up in the… [+921 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Nauman khan',
+      'title': 'Tesla Slashes UK Leasing Prices Up to 40%--Should You Buy It Here?',
+      'description': 'UK Sales Plunge Forces Tesla to Cut Leases by Nearly Half',
+      'url': 'https://finance.yahoo.com/news/tesla-slashes-uk-leasing-prices-123537353.html',
+      'urlToImage': 'https://media.zenfs.com/en/us.finance.gurufocus/9ed90501103614bf41383ecd77444d7c',
+      'publishedAt': '2025-08-18T12:35:37Z',
+      'content': 'Aug 18 - Tesla (NASDAQ:TSLA) is offering leasing companies in the U.K. discounts up to 40% as the EV maker fights a sales slump. The Times reported the move, saying unsold cars and limited storage fo… [+1789 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ali Ahmed',
+      'title': 'TD Cowen Lifts Tesla (TSLA) Price Target, Keeps Buy Rating',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one of the 11 Best Revenue Growth Stocks to Buy Now. On July 24, TD Cowen increased its price target for Tesla, Inc...',
+      'url': 'https://finance.yahoo.com/news/td-cowen-lifts-tesla-tsla-070301227.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/98a64c7bd4d70dbd9748849d899a46a7',
+      'publishedAt': '2025-08-15T07:03:01Z',
+      'content': 'Tesla, Inc. (NASDAQ:TSLA) is one of the 11 Best Revenue Growth Stocks to Buy Now. On July 24, TD Cowen increased its price target for Tesla, Inc. (NASDAQ:TSLA) from $330 to $374 while keeping a Buy r… [+1477 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Rameen Kasana',
+      'title': 'FCG Investment Co Lifts Tesla, Inc. (TSLA) Stake by 547%',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is among the best stocks to buy now according to AI. FCG Investment Co has increased its stake in Tesla, Inc. (NASDAQ:TSLA) by a...',
+      'url': 'https://finance.yahoo.com/news/fcg-investment-co-lifts-tesla-052138858.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/R3DsTXHuX1Up50du0B.awA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzM-/https://media.zenfs.com/en/insidermonkey.com/1277c6032fd09b727a10249a170024cf',
+      'publishedAt': '2025-08-24T05:21:38Z',
+      'content': 'Tesla, Inc. (NASDAQ:TSLA) is among the best stocks to buy now according to AI. FCG Investment Co has increased its stake in Tesla, Inc. (NASDAQ:TSLA) by a whopping 546.9% in the first quarter, accord… [+1597 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Hamna Asim',
+      'title': 'CFRA Boosts Mobileye (MBLY) to Strong Buy Following Advancements in Robotaxi Operations',
+      'description': 'Mobileye Global Inc. (NASDAQ:MBLY) is one of the best meme stocks. On July 24, CFRA raised the rating for MBLY from Buy to Strong Buy, also upping the price ...',
+      'url': 'https://finance.yahoo.com/news/cfra-boosts-mobileye-mbly-strong-112722424.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/JOoTaqLgWsFkB0CJW.Ibiw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDE-/https://media.zenfs.com/en/insidermonkey.com/4fd5f9660ddf808ee8915bf26873abe6',
+      'publishedAt': '2025-08-29T11:27:22Z',
+      'content': 'Mobileye Global Inc. (NASDAQ:MBLY) is one of the best meme stocks. On July 24, CFRA raised the rating for MBLY from Buy to Strong Buy, also upping the price target to $21 from $22.\r\nThe research firm… [+1868 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ananya Gairola',
+      'title': 'Jeff Bezos Once Said Great Leaders Need More Sleep, Not More Hours — Amazon Founder Then Explained His Point Using This Warren Buffett Rule',
+      'description': 'Jeff Bezos, the Amazon.com, Inc. founder, once revealed that quality rest and fewer, smarter decisions—not hustle culture—are the keys to long-term...',
+      'url': 'https://finance.yahoo.com/news/jeff-bezos-once-said-great-211012258.html',
+      'urlToImage': 'https://media.zenfs.com/en/benzinga_79/728763df7412eef4a9adaafb3d097aae',
+      'publishedAt': '2025-08-10T21:10:12Z',
+      'content': 'Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\r\nJeff Bezos, the Amazon.com, Inc. founder, once revealed that quality rest and fewer, smarter deci… [+2542 chars]'
+    },
+    {
+      'source': {
+        'id': 'business-insider',
+        'name': 'Business Insider'
+      },
+      'author': 'ktl@businessinsider.com (Katherine Tangalakis-Lippert)',
+      'title': 'Can AI take your order? Welcome to the restaurant of the future.',
+      'description': 'Business Insider spoke to seven experts to discuss the design, marketing, and technological trends shaping the future of the restaurant industry.',
+      'url': 'https://www.businessinsider.com/future-restaurants-cashless-robotic-servers-retro-design-2025-7',
+      'urlToImage': 'https://i.insider.com/6895021b194a2d49b8ae348d?width=1200&format=jpeg',
+      'publishedAt': '2025-08-10T09:57:01Z',
+      'content': 'It turns out Elon Musk might be on to something with his retro-futuristic Tesla Diner.\r\nWith sci-fi classics playing on giant drive-in screens, servers dashing by on roller skates, and EVs and roboti… [+7049 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': None,
+      'title': 'Wells Fargo Reiterates ‘Sell’ Rating on Tesla, Inc. (TSLA); Morgan Stanley Maintains ‘Buy’',
+      'description': None,
+      'url': 'https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_65075297-9c64-4a47-82d8-3a9892dd4fb4',
+      'urlToImage': None,
+      'publishedAt': '2025-08-17T06:25:30Z',
+      'content': "If you click 'Accept all', we and our partners, including 236 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+714 chars]"
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Forbes'
+      },
+      'author': 'Alison Durkee, Forbes Staff, \n Alison Durkee, Forbes Staff\n https://www.forbes.com/sites/alisondurkee/',
+      'title': 'Marjorie Taylor Greene’s Financial Disclosure Doesn’t Mention Book Agreement—Which Could Be Illegal, Expert Says',
+      'description': 'Greene’s agreement for her 2023 book should have been included after she reported receiving more than $178,000 in royalties, attorney Brett Kappel confirmed to Forbes.',
+      'url': 'https://www.forbes.com/sites/alisondurkee/2025/08/18/marjorie-taylor-greenes-financial-disclosure-doesnt-mention-book-agreement-which-could-be-illegal-expert-says/',
+      'urlToImage': 'https://imageio.forbes.com/specials-images/imageserve/68a362cb6565330c3cfa056a/0x0.jpg?format=jpg&crop=2429,1365,x0,y61,safe&height=900&width=1600&fit=bounds',
+      'publishedAt': '2025-08-18T17:46:21Z',
+      'content': 'Rep. Marjorie Taylor Greene, R-Ga., filed her 2024 financial disclosure last week without mentioning her book agreement with Donald Trump Jr.s publishing house, which appears to run afoul of federal … [+6012 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Syeda Seirut Javed',
+      'title': 'Jim Cramer on Ouster: “It is Fine as a Spec”',
+      'description': 'Ouster, Inc. (NASDAQ:OUST) is one of the stocks Jim Cramer recently shed light on. Highlighting the company’s role in autonomy tech, strong revenue growth...',
+      'url': 'https://finance.yahoo.com/news/jim-cramer-ouster-fine-spec-035740463.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/bsr0sJ_TPsXyOf9TajwxMg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDA-/https://media.zenfs.com/en/insidermonkey.com/2d22beb31b770813a228fb67297cb5d3',
+      'publishedAt': '2025-08-29T03:57:40Z',
+      'content': 'Ouster, Inc. (NASDAQ:OUST) is one of the stocks Jim Cramer recently shed light on. Highlighting the companys role in autonomy tech, strong revenue growth, low debt, and a recent fourfold stock increa… [+1603 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Maham Fatima',
+      'title': 'Tesla Seeks to Enter the British Energy Market Amid EV Slowdown',
+      'description': 'Tesla Inc. (NASDAQ:TSLA) is one of the best high-volume stocks to invest in. On August 11, it was reported that Elon Musk’s company, Tesla, is moving to...',
+      'url': 'https://finance.yahoo.com/news/tesla-seeks-enter-british-energy-065132376.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/R3DsTXHuX1Up50du0B.awA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzM-/https://media.zenfs.com/en/insidermonkey.com/1277c6032fd09b727a10249a170024cf',
+      'publishedAt': '2025-08-15T06:51:32Z',
+      'content': 'Tesla Inc. (NASDAQ:TSLA) is one of the best high-volume stocks to invest in. On August 11, it was reported that\xa0Elon Musks company, Tesla, is moving to enter the British energy market and has applied… [+1812 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Digitimes'
+      },
+      'author': 'DIGITIMES',
+      'title': 'Tesla China shipments fall again as competition heats up',
+      'description': "Shipments from Tesla Inc.'s Shanghai factory slipped back into decline on intense competition in China and global trade uncertainties.",
+      'url': 'https://www.digitimes.com/news/a20250805VL206/tesla-shanghai-competition-shipments-sales.html',
+      'urlToImage': 'https://img.digitimes.com/newsshow/20250805vl206_files/1_b.jpg',
+      'publishedAt': '2025-08-05T06:16:32Z',
+      'content': 'Save my User ID and Password\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function… [+307 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Vanity Fair'
+      },
+      'author': 'Bess Levin',
+      'title': '“If You Threaten to Fire Him, You Blow Up the Company”: The Catch-22 of Elon’s $29 Billion Tesla Payday',
+      'description': 'Elon Musk’s foray into politics has not been great for Tesla—but investors don’t really have a choice.',
+      'url': 'https://www.vanityfair.com/news/story/elon-musk-29-billion-tesla-payday',
+      'urlToImage': 'https://media.vanityfair.com/photos/6838afff1f8569f26c11d8aa/16:9/w_1280,c_limit/2207708415',
+      'publishedAt': '2025-08-06T15:54:44Z',
+      'content': 'By now youve likely heard the news that Tesla has awarded Elon Musk 96 million shares of the company, valued at $29 billion. Despite his foray into politics contributing to a 25% drop in the companys… [+3736 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Technews.tw'
+      },
+      'author': 'MoneyDJ',
+      'title': 'Salesforce 執行長盛讚 Optimus 機器人 特斯拉回神',
+      'description': '受惠市場看好人形機器人「Optimus」、加上線上客戶管理軟體提供商暨企業雲端運算公司 Salesforce.com Inc. 執行長 Marc Benioff 加入 Optimus 粉絲俱樂部，特斯拉（Tesla Inc.）股價略為回神。 Seeking Alpha報導，特斯拉近日在願景計畫第四部...',
+      'url': 'https://technews.tw/2025/09/04/marc-benioff-optimus/',
+      'urlToImage': 'https://img.technews.tw/wp-content/uploads/2025/09/04094652/Marc-Benioff-musk.jpg',
+      'publishedAt': '2025-09-04T02:30:00Z',
+      'content': 'Optimus Salesforce.com Inc. Marc Benioff Optimus Tesla Inc.\r\nSeeking AlphaMaster Plan Part IVOptimus\r\nSalesforceBenioff 3XOptimus\r\nThe boys are back in town!Amazing what @elonmusk is doing to create … [+178 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ricardo Pillai',
+      'title': 'Tesla, Inc. (TSLA): A Bull Case Theory',
+      'description': 'We came across a bullish thesis on Tesla, Inc. on Investment Ideas by Antonio’s Substack by Antonio Linares. In this article, we will summarize the bulls...',
+      'url': 'https://finance.yahoo.com/news/tesla-inc-tsla-bull-case-091425933.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/6ab191b18aac8363bc6e13f3c3e2b8b5',
+      'publishedAt': '2025-08-27T09:14:25Z',
+      'content': "We came across a\xa0bullish thesis\xa0on Tesla, Inc. \xa0on Investment Ideas by Antonios Substack by Antonio Linares. In this article, we will summarize the bulls thesis on TSLA. Tesla, Inc. 's share was trad… [+2810 chars]"
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'MarketWatch'
+      },
+      'author': 'Bill Peters',
+      'title': 'Soros, Appaloosa boost their Nvidia stake. They also bought this beaten-down stock, and it’s rallying.',
+      'description': 'Both firms also bought more of UnitedHealth, which was rallying after hours',
+      'url': 'https://www.marketwatch.com/story/soros-appaloosa-boost-their-holdings-in-this-mag-7-stock-amid-ai-spending-boom-514807d8',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/sbKJwLz6saM1PRVJOAf2Gw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02MDA-/https://media.zenfs.com/en/marketwatch_hosted_869/ba2c1f1e55f6c1c19cb383fcebf99d23',
+      'publishedAt': '2025-08-15T00:19:00Z',
+      'content': 'Soros Fund and Appaloosa both bought a whole lot more Nvidia Corp. in the second quarter. - AFP/Getty Images\r\nSoros Fund Management and Appaloosa Management both bought a whole lot more Nvidia Corp. … [+1231 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Bloomberg',
+      'title': 'New Tesla, Nvidia Funds Offer Leveraged Bets',
+      'description': 'Leverage Shares by Themes offers single-stock funds tied to popular names like Tesla Inc. and Nvidia Corp. that use options to deliver monthly leverage that ...',
+      'url': 'https://finance.yahoo.com/video/tesla-nvidia-funds-offer-leveraged-173932945.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/vLROrKHF4Byhvw3WLh1NlA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/bloomberg_markets_video_2/5183cd5f6e11734c1b201ffc28294e6f',
+      'publishedAt': '2025-08-18T17:39:32Z',
+      'content': "Leverage Shares by Themes offers single-stock funds tied to popular names like Tesla Inc. and Nvidia Corp. that use options to deliver monthly leverage that matches a stock's declines rather than mag… [+45 chars]"
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ghazal Ahmed',
+      'title': 'BofA Maintains Neutral on Tesla (TSLA) as Chip Tariffs Loom',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one of the Hot AI Stocks on Wall Street’s Radar. One of the biggest analyst calls on Thursday, August 7, was for Tesla. Bank of ...',
+      'url': 'https://finance.yahoo.com/news/bofa-maintains-neutral-tesla-tsla-194732591.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/73DOAWfcKDWIhf2SeltdKw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzM-/https://media.zenfs.com/en/insidermonkey.com/d1d9dd9191d2bacb205f9f5dedb1711c',
+      'publishedAt': '2025-08-09T19:47:32Z',
+      'content': 'Tesla, Inc. (NASDAQ:TSLA) is one of the Hot AI Stocks on Wall Streets Radar.\xa0One of the biggest analyst calls on Thursday, August 7, was for Tesla. Bank of America reiterated the stock as Neutral sta… [+946 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Vlad Schepkov',
+      'title': 'Apple reportedly wants Google’s Gemini to power new Siri',
+      'description': 'Investing.com -- Apple Inc (NASDAQ:AAPL). is said to be exploring the possibility of using Google’s Gemini model to power a revamped version of its Siri...',
+      'url': 'https://finance.yahoo.com/news/apple-reportedly-wants-google-gemini-175419728.html',
+      'urlToImage': 'https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png',
+      'publishedAt': '2025-08-22T17:54:19Z',
+      'content': 'Investing.com -- Apple Inc (NASDAQ:AAPL). is said to be exploring the possibility of using Googles Gemini model to power a revamped version of its Siri voice assistant, potentially outsourcing more o… [+1138 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Forbes'
+      },
+      'author': 'Pamela N. Danziger, Senior Contributor, \n Pamela N. Danziger, Senior Contributor\n https://www.forbes.com/sites/pamdanziger/',
+      'title': 'Bed Bath & Beyond Is Back With Plans For 300 New Stores, But None In California',
+      'description': 'Bed Bath & Beyond executive chairman Marcus Lemonis announced no BB&B stores will open in California, as the company plans to open 300 new stores.',
+      'url': 'https://www.forbes.com/sites/pamdanziger/2025/08/21/bed-bath--beyond-is-back-with-plans-for-300-new-stores-but-none-in-california/',
+      'urlToImage': 'https://imageio.forbes.com/specials-images/imageserve/68a79746eee1372ae77a5eb4/0x0.jpg?format=jpg&crop=2790,1569,x0,y144,safe&height=900&width=1600&fit=bounds',
+      'publishedAt': '2025-08-21T22:38:50Z',
+      'content': 'The old Beyond Inc., newly resurrected as Bed Bath &amp; Beyond, is starting to open new stores, but executive chairman Marcus Lemonis announced that the company will steer clear of California becaus… [+4361 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Leblogauto.com'
+      },
+      'author': 'François Tessier',
+      'title': 'Tesla se prépare à tester un service de covoiturage autonome à New York',
+      'description': 'Tesla recrute à New York pour tester l’Autopilot, laissant entrevoir un futur service de covoiturage autonome dans la ville. Tesla recrute pour tester l’Autopilot dans [...]\nL’article Tesla se prépare à tester un service de covoiturage autonome à New York est…',
+      'url': 'https://www.leblogauto.com/actualites/tesla-se-prepare-a-tester-un-service-de-covoiturage-autonome-a-new-york/',
+      'urlToImage': 'https://www.leblogauto.com/wp-content/uploads/2025/08/Screenshot-2025-08-14-10.47.08-1.png',
+      'publishedAt': '2025-08-20T06:16:00Z',
+      'content': 'Tesla recrute à New York pour tester l’Autopilot, laissant entrevoir un futur service de covoiturage autonome dans la ville.\r\nTesla Inc. vient de publier une offre d’emploi intrigante dans sa divisio… [+3195 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Digitimes'
+      },
+      'author': 'DIGITIMES',
+      'title': 'Tesla disbands Dojo supercomputer team in blow to AI effort',
+      'description': "Tesla Inc. is disbanding its Dojo supercomputer team and its leader will depart the company, according to people familiar with the matter, upending the automaker's effort to develop in-house chips for driverless technology.",
+      'url': 'https://www.digitimes.com/news/a20250808VL204/tesla-supercomputer-chips-bloomberg-samsung.html',
+      'urlToImage': 'https://img.digitimes.com/newsshow/20250808vl204_files/1_b.jpg',
+      'publishedAt': '2025-08-08T02:12:39Z',
+      'content': 'Save my User ID and Password\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function… [+307 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Leblogauto.com'
+      },
+      'author': 'François Tessier',
+      'title': 'Coup dur pour Tesla en Turquie : la taxe sur les véhicules électriques grimpe à 25 %',
+      'description': 'La Turquie augmente brutalement sa taxe sur les véhicules électriques. Tesla, en pleine expansion locale, pourrait voir sa croissance fortement freinée. Tesla en difficulté : [...]\nL’article Coup dur pour Tesla en Turquie : la taxe sur les véhicules électriqu…',
+      'url': 'https://www.leblogauto.com/actualites/coup-dur-pour-tesla-en-turquie-la-taxe-sur-les-vehicules-electriques-grimpe-a-25/',
+      'urlToImage': 'https://www.leblogauto.com/wp-content/uploads/2025/07/Screenshot-2025-07-25-10.35.54-1.png',
+      'publishedAt': '2025-08-05T10:12:00Z',
+      'content': 'La Turquie augmente brutalement sa taxe sur les véhicules électriques. Tesla, en pleine expansion locale, pourrait voir sa croissance fortement freinée.\r\nAlors que Tesla Inc. tente de compenser le ra… [+3393 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Rishabh Mishra',
+      'title': "Pokémon Cards Crush S&P 500? Redditor Says Even Warren Buffett May Need To 'Rethink' His Strategy Amid Massive Returns",
+      'description': 'A viral Reddit post on the r/Finanzen subreddit is questioning whether even the ‘Oracle of Omaha’ Warren Buffett needs to re-evaluate his strategy, as data...',
+      'url': 'https://finance.yahoo.com/news/pok-mon-cards-crush-p-182939797.html',
+      'urlToImage': 'https://media.zenfs.com/en/benzinga_79/668bae2936618d8827958fbbe1b51001',
+      'publishedAt': '2025-08-07T18:29:39Z',
+      'content': 'Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\r\nA viral Reddit post on the r/Finanzen subreddit is questioning whether even the Oracle of Omaha W… [+3559 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Investopedia'
+      },
+      'author': 'Aaron McDade',
+      'title': "The Cowboys Sold For $140 Million in 1989—They're Now Worth $12.8 Billion. Here's How That 9,000% Return Compares to Market Giants",
+      'description': "The Dallas Cowboys sold for $140 million in February 1989, and are now worth $12.8 billion, per a new estimate. Here's a look at how that 9,000% return looks...",
+      'url': 'https://www.investopedia.com/the-dallas-cowboys-sold-for-usd140-million-in-1989-they-re-now-worth-usd12-8-billion-here-s-how-that-9-000-return-compares-to-market-giantsthe-cowboys-sold-for-usd140-million-in-1989-they-re-now-worth-usd12-8-billion-here-s-how-that-9-000-return-compares-to-market-giants-jerry-jones-nfl-11790331',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/SlDNMOHcwn.EYXgBWzK3MQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD03Nzg-/https://media.zenfs.com/en/investopedia_245/be2dcceecef7be30f34e479b8c563080',
+      'publishedAt': '2025-08-15T17:37:09Z',
+      'content': 'Frederic J. Brown / AFP / Getty Images\r\n A Netflix documentary about Jerry Jones and the Dallas Cowboys is set to be released on Netflix on Aug. 19\r\n<ul><li>The Dallas Cowboys are now valued at $12.8… [+3105 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Sam Boughedda',
+      'title': 'PDD Holdings soars as Q2 earnings smash expectations',
+      'description': 'Investing.com -- PDD Holdings Inc. shares jumped over 11% premarket on Monday after the e-commerce giant reported second-quarter earnings that significantly ...',
+      'url': 'https://finance.yahoo.com/news/pdd-holdings-soars-q2-earnings-111304486.html',
+      'urlToImage': 'https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png',
+      'publishedAt': '2025-08-25T11:13:04Z',
+      'content': 'Investing.com -- PDD Holdings Inc. shares jumped over 11% premarket on Monday after the e-commerce giant reported second-quarter earnings that significantly exceeded analyst expectations, despite fac… [+1755 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ghazal Ahmed',
+      'title': 'Wall Street Watch: Tesla (TSLA) Neutral, Robotaxi Push Targets Half of U.S.',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one the Buzzing AI Stocks on Wall Street. On August 15, Bank of America reiterated the stock as “Neutral” stating that the...',
+      'url': 'https://finance.yahoo.com/news/wall-street-watch-tesla-tsla-173127994.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/88ff36b867d43de240dd7e19110814bc',
+      'publishedAt': '2025-08-18T17:31:27Z',
+      'content': 'Tesla, Inc.\xa0(NASDAQ:TSLA) is one the Buzzing AI Stocks on Wall Street.\xa0\xa0On August 15, Bank of America reiterated the stock as Neutral stating that the company is making strides in expanding its robot… [+1107 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ghazal Ahmed',
+      'title': 'Analysts Say Tesla’s (TSLA) Real Value May Lie in the Story, Not the Numbers',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one of the AI Stocks Making Waves on Wall Street. On July 31, Wolfe Research analyst Emmanuel Rosner reiterated a “Peerperform” ...',
+      'url': 'https://finance.yahoo.com/news/analysts-tesla-tsla-real-value-083656861.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/f605d006edcc6d4452a5aef69b1a7127',
+      'publishedAt': '2025-08-05T08:36:56Z',
+      'content': 'Tesla, Inc.\xa0(NASDAQ:TSLA) is one of the AI Stocks Making Waves on Wall Street.\xa0 On July 31, Wolfe Research analyst Emmanuel Rosner reiterated a Peerperform rating on the stock without a\xa0 price target… [+1860 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ramish Cheema',
+      'title': 'Tesla, Inc. (TSLA) “Is A Terrific Buy Here,” Says Jim Cramer',
+      'description': 'We recently published 12 Stocks Jim Cramer Discussed As He Said SpaceX’s Starlink Internet Could Help President Trump. Tesla, Inc. (NASDAQ:TSLA) is one of...',
+      'url': 'https://finance.yahoo.com/news/tesla-inc-tsla-terrific-buy-204534107.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/db2bb0bb195bee9d75e78a2a22919572',
+      'publishedAt': '2025-08-29T20:45:34Z',
+      'content': 'We recently published 12 Stocks Jim Cramer Discussed As He Said SpaceXs Starlink Internet Could Help President Trump. Tesla, Inc. (NASDAQ:TSLA) is one of the stocks Jim Cramer recently discussed.\r\nTe… [+1617 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Sam Boughedda',
+      'title': 'KE Holdings Q2 revenue rises, beats EPS estimates',
+      'description': 'Investing.com -- KE Holdings Inc., an integrated platform for housing transactions and services, reported its second quarter 2025 results on Tuesday.',
+      'url': 'https://finance.yahoo.com/news/ke-holdings-q2-revenue-rises-104400323.html',
+      'urlToImage': 'https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png',
+      'publishedAt': '2025-08-26T10:44:00Z',
+      'content': 'Investing.com -- KE Holdings Inc., an integrated platform for housing transactions and services, reported its second quarter 2025 results on Tuesday.\r\nThe company posted revenue of RMB26.0 billion ($… [+2090 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'TheBlaze'
+      },
+      'author': 'Carlos Garcia',
+      'title': 'Elon Musk made striking political contributions during his falling-out with Trump, filings show',
+      'description': 'New campaign funding filings show that Elon Musk was supportive of pro-Trump and pro-Republican efforts even as he was falling away from both in public.Musk had headed up the Department of Government Efficiency in the Trump administration and enthusiastically…',
+      'url': 'https://www.theblaze.com/news/elon-musk-contributions-trump-feud',
+      'urlToImage': 'https://www.theblaze.com/media-library/elon-musk-made-striking-political-contributions-during-his-falling-out-with-trump-filings-show.jpg?id=61431212&width=1200&height=600&coordinates=0%2C174%2C0%2C174',
+      'publishedAt': '2025-08-05T21:05:00Z',
+      'content': 'New campaign funding filings show that Elon Musk was supportive of pro-Trump and pro-Republican efforts even as he was falling away from both in public.\r\nMusk had headed up the Department of Governme… [+1910 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Technews.tw'
+      },
+      'author': 'MoneyDJ',
+      'title': '美韓峰會在即 韓媒：三星、SK 海力士趕工投資案',
+      'description': '韓媒傳出，就在美韓預定 8 月 25 日舉行高峰會、AI 晶片成為重要議程之際，三星電子（Samsung Electronics）、SK 海力士（SK hynix）正在加緊完成額外的赴美投資計畫。 Business Korea 11日引述業界消息報導，三星拿下特斯拉（Tesla Inc.）、蘋果（A...',
+      'url': 'https://technews.tw/2025/08/11/samsung-considers-major-investment-boost-in-u-s-factory/',
+      'urlToImage': 'https://img.technews.tw/wp-content/uploads/2025/02/07161620/shutterstock_1686362245.jpg',
+      'publishedAt': '2025-08-11T03:15:04Z',
+      'content': '8 25 AI Samsung ElectronicsSK SK hynix\r\nBusiness Korea 11Tesla Inc.Apple Inc.1072\r\nTaylor44020243704270\r\n72823AI10\r\nTaylor Fab 191.8%10\r\nSK38.7HBM2028HBM\r\nSK\r\nMoneyDJ shutterstock'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Technews.tw'
+      },
+      'author': 'MoneyDJ',
+      'title': '馬斯克稱新版 FSD 9 月底推、影像大提升 Tesla 嗨',
+      'description': '特斯拉（Tesla Inc.）執行長馬斯克（Elon Musk）透露公司正在訓練全自動輔助駕駛（FSD）系統的升級版，影像壓縮品質將「大幅改善」，股價應聲跳高。 馬斯克6日透過社交平台X表示，特斯拉正在訓練一款新版FSD模型，其參數量約為現行版本的10倍，且影像壓縮造成的畫質損失問題將獲得大幅改善。...',
+      'url': 'https://technews.tw/2025/08/07/elon-musk-teases-notable-improvements-for-teslas-new-fsd-model/',
+      'urlToImage': 'https://img.technews.tw/wp-content/uploads/2025/02/07161454/shutterstock_2441514279.jpg',
+      'publishedAt': '2025-08-07T04:30:02Z',
+      'content': 'Tesla Inc.Elon MuskFSD\r\n6XFSD10\r\nTesla is training a new FSD model with ~10X params and a big improvement to video compression loss.\r\nProbably ready for public release end of next month if testing go… [+176 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ananya Gairola',
+      'title': "Elizabeth Warren Says Elon Musk's SpaceX Is Paying Less Tax Than You But Getting 'Billions' From The Government: Trump And GOP 'Rigged' The Tax Code",
+      'description': "Sen. Elizabeth Warren (D-Mass.) has accused Elon Musk's SpaceX of benefiting from billions in U.S. government contracts while paying little to no federal...",
+      'url': 'https://finance.yahoo.com/news/elizabeth-warren-says-elon-musks-104613445.html',
+      'urlToImage': 'https://media.zenfs.com/en/Benzinga/b0934a6f06085d6e4a6f3ee907095b19',
+      'publishedAt': '2025-08-20T10:46:13Z',
+      'content': "Sen. Elizabeth Warren (D-Mass.) has accused Elon Musk's SpaceX of benefiting from billions in U.S. government contracts while paying little to no federal taxes.\r\nOn Monday, Warren took to X, formerly… [+3023 chars]"
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Abdul Rahman',
+      'title': 'Tesla (TSLA) Offers 40% Leasing Discounts to Bolster Europe Sales',
+      'description': 'Tesla, Inc. (NASDAQ:TSLA) is one of the top 10 stocks to buy now according to Cathie Wood. On August 17, the company moved to shore up its market share in...',
+      'url': 'https://finance.yahoo.com/news/tesla-tsla-offers-40-leasing-042117262.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/17cf1c2403c4e17c2a81a542c73c4aee',
+      'publishedAt': '2025-08-25T04:21:17Z',
+      'content': 'Tesla, Inc. (NASDAQ:TSLA) is one of the top 10 stocks to buy now according to Cathie Wood. On August 17, the company moved to shore up its market share in the UK and Europe by offering steep discount… [+1655 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Luke Juricic',
+      'title': 'Figma warns of upcoming share unlock as stock sinks post-earnings',
+      'description': 'Investing.com -- Figma Inc (NYSE:FIG) shares fell sharply in after-hours trading Wednesday following the company’s second-quarter earnings report that missed...',
+      'url': 'https://finance.yahoo.com/news/figma-warns-upcoming-share-unlock-205354452.html',
+      'urlToImage': 'https://s.yimg.com/cv/apiv2/cv/apiv2/social/images/yahoo-finance-default-logo.png',
+      'publishedAt': '2025-09-03T20:53:54Z',
+      'content': 'Investing.com -- Figma Inc (NYSE:FIG) shares fell sharply in after-hours trading Wednesday following the companys second-quarter earnings report that missed Wall Streets profit expectations despite d… [+2346 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Sanmit Amin',
+      'title': 'Morgan Stanley Predicts Record Q3 Sales for Nio (NIO) Amid Robust Demand',
+      'description': 'Nio Inc. (NYSE:NIO) is one of the best high growth consumer stocks to buy now. On August 16, Morgan Stanley said that it expects Nio Inc. (NYSE:NIO) to...',
+      'url': 'https://finance.yahoo.com/news/morgan-stanley-predicts-record-q3-034601734.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/48af19771422c1144ab6668e8f87c520',
+      'publishedAt': '2025-08-23T03:46:01Z',
+      'content': 'Nio Inc. (NYSE:NIO) is one of the best high growth consumer stocks to buy now.\xa0On August 16, Morgan Stanley said that it expects Nio Inc. (NYSE:NIO) to report record Q3 sales guidance given the stron… [+1713 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Insurance Journal'
+      },
+      'author': 'Admin',
+      'title': 'Tesla Secures Texas Rideshare Permit for Robotaxi Operation',
+      'description': 'Tesla Inc. has been granted a rideshare license in Texas, paving the way for the electric-vehicle maker to operate its robotaxi service under new regulations governing autonomous vehicles in the state. Tesla Robotaxi LLC is now listed as a transportation …',
+      'url': 'https://www.insurancejournal.com/news/southcentral/2025/08/08/835072.htm',
+      'urlToImage': 'https://www.insurancejournal.com/app/uploads/2025/08/Tesla-Robotaxi-Permit-scaled.jpg',
+      'publishedAt': '2025-08-08T15:20:15Z',
+      'content': 'Tesla Inc. has been granted a rideshare license in Texas, paving the way for the electric-vehicle maker to operate its robotaxi service under new regulations governing autonomous vehicles in the stat… [+1131 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Nextbigwhat.com'
+      },
+      'author': 'Tom',
+      'title': 'Musk predicts major value shift for Tesla towards Optimus robots',
+      'description': "Elon Musk has shifted the focus of Tesla Inc. away from its automotive division, stating that he believes 80% of the company's future value will come from the upcoming Optimus humanoid robot. Despite the robots still being in development and not yet a source …",
+      'url': 'https://nextbigwhat.com/musk-predicts-major-value-shift-for-tesla-towards-optimus-robots/',
+      'urlToImage': 'https://i0.wp.com/nextbigwhat.com/wp-content/uploads/2025/09/1200x-1.jpg?fit=1200%2C799&ssl=1',
+      'publishedAt': '2025-09-02T13:03:43Z',
+      'content': 'Subscribe now to keep reading and get access to the full archive.\r\nContinue reading'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Maham Fatima',
+      'title': 'Uber Freight Names Former Uber, Tesla Exec Rebecca Tinucci as New CEO',
+      'description': 'Uber Technologies Inc. (NYSE:UBER) is one of the best high-volume stocks to invest in. On August 12, Uber Freight announced the appointment of Rebecca...',
+      'url': 'https://finance.yahoo.com/news/uber-freight-names-former-uber-065117447.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/GjtvmBhItrilu8Ag7qjwaA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzM-/https://media.zenfs.com/en/insidermonkey.com/1b0d24331c5749b8809056a69d9d96ee',
+      'publishedAt': '2025-08-15T06:51:17Z',
+      'content': 'Uber Technologies Inc. (NYSE:UBER) is one of the best high-volume stocks to invest in. On August 12, Uber Freight announced the appointment of Rebecca Tinucci as its new CEO. Tinucci, who is a former… [+2053 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Forbes'
+      },
+      'author': 'Brad Templeton, Senior Contributor, \n Brad Templeton, Senior Contributor\n https://www.forbes.com/sites/bradtempleton/',
+      'title': 'What Is The Robotaxi Vision That’s Worth Trillions?',
+      'description': 'Billions are being invested, but the potential return is far beyond just being a better Uber.   Car replacement is where companies hope to make trillions',
+      'url': 'https://www.forbes.com/sites/bradtempleton/2025/08/20/what-is-the-robotaxi-vision-thats-worth-trillions/',
+      'urlToImage': 'https://imageio.forbes.com/specials-images/imageserve/68a3b4a3c239b900e2389b9f/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds',
+      'publishedAt': '2025-08-20T12:00:00Z',
+      'content': 'Why do people talk about self-driving taxis as the path to trillions of value?\r\nImage courtesy Tesla Inc. edited by Brad Templeton\r\nCompanies around the world are investing many billions to win the s… [+7545 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Crooksandliars.com'
+      },
+      'author': 'Conover Kennard',
+      'title': "Trump's Latest Distraction: 'Disgusting' Nancy Pelosi 'Who Impeached Me Twice'",
+      'description': "Unsurprisingly, Trump is creating another distraction from Pedo-gate. Senator Josh Hawley, a bill's sponsor, seems to prohibit elected officials from purchasing or selling individual stocks, and that sounds like something we can get behind. However, Hawley th…",
+      'url': 'https://crooksandliars.com/2025/08/trumps-latest-distraction-disgusting-nancy',
+      'urlToImage': 'https://crooksandliars.com/files/primary_image/25/08/54234406077_a2a8598d43_k.jpg',
+      'publishedAt': '2025-08-10T15:53:13Z',
+      'content': "Unsurprisingly, Trump is creating another distraction from Pedo-gate. Senator Josh Hawley, a bill's sponsor, seems to prohibit elected officials from purchasing or selling individual stocks, and that… [+2482 chars]"
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Adrian Volenik',
+      'title': "Elon Musk Says Success Comes Down To 'Simple Math.' Putting In 100 Hours A Week Means You'll Achieve Twice As Much As Those Working 50",
+      'description': 'Elon Musk\'s philosophy on success doesn\'t rely on buzzwords or vague motivation. Instead, it comes down to what he calls "simple math." If You Work Twice As ...',
+      'url': 'https://finance.yahoo.com/news/elon-musk-says-success-comes-170108350.html',
+      'urlToImage': 'https://media.zenfs.com/en/Benzinga/47e525f02c0f9a9f0fee5d1899bdd4e3',
+      'publishedAt': '2025-08-22T17:01:08Z',
+      'content': 'Elon Musk\'s philosophy on success doesn\'t rely on buzzwords or vague motivation. Instead, it comes down to what he calls "simple math."\r\nIn a 2014 commencement speech at the University of Southern Ca… [+2054 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'TheStreet'
+      },
+      'author': 'Scott Melker',
+      'title': 'Kraken exec says tokenized stocks will let you ‘buy coffee with Tesla’',
+      'description': 'Kraken executive Mark Greenberg says the exchange’s xStocks are “at the forefront” of a market shift, with plans to expand into Europe as the sector nears...',
+      'url': 'https://www.thestreet.com/crypto/markets/kraken-exec-says-tokenized-stocks-will-let-you-buy-coffee-with-tesla',
+      'urlToImage': 'https://media.zenfs.com/en/thestreet_881/37a570aa159b9021ed5bee4805295f74',
+      'publishedAt': '2025-08-08T17:27:10Z',
+      'content': 'Kraken exec says tokenized stocks will let you buy coffee with Tesla originally appeared on TheStreet.\r\nCryptocurrency exchange Kraken is taking a big swing at the emerging market for tokenized equit… [+3796 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Forbes'
+      },
+      'author': 'Robert Barone, Contributor, \n Robert Barone, Contributor\n https://www.forbes.com/sites/greatspeculations/people/robertbarone/',
+      'title': 'Data Shows A Weakening Economy But Markets And Fed Unresponsive',
+      'description': 'Despite a clearly weakening economy, the equity markets continued on an upward path. For the week ended Friday, August 8th, the Nasdaq advanced nearly 4%...',
+      'url': 'https://www.forbes.com/sites/greatspeculations/2025/08/11/data-shows-a-weakening-economy-but-markets-and-fed-unresponsive/',
+      'urlToImage': 'https://imageio.forbes.com/specials-images/imageserve/689a51c3e51e6328374407d2/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds',
+      'publishedAt': '2025-08-11T20:31:36Z',
+      'content': 'Despite a clearly weakening economy, the equity markets continued on an upward path. For the week ended Friday, August 8th, the Nasdaq advanced nearly 4%, more than compensating for the prior weeks -… [+8765 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Forbes'
+      },
+      'author': 'Robert Barone, Contributor, \n Robert Barone, Contributor\n https://www.forbes.com/sites/greatspeculations/people/robertbarone/',
+      'title': 'Fed Chair Powell Acknowledges Slowing Economy: Rate Reductions Soon',
+      'description': 'Whenever the Fed Chairman gives a speech, there is always the possibility that it will move markets. That’s why such speeches are usually devoid of policy changes.',
+      'url': 'https://www.forbes.com/sites/greatspeculations/2025/08/26/fed-chair-powell-acknowledges-slowing-economy-rate-reductions-soon/',
+      'urlToImage': 'https://imageio.forbes.com/specials-images/imageserve/68ae20d87d315e9ce18a86d9/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds',
+      'publishedAt': '2025-08-26T21:12:00Z',
+      'content': 'Whenever the Fed Chairman gives a speech, there is always the possibility that it will move markets. Thats why such speeches are usually devoid of policy changes. But Powells speech on Friday morning… [+9044 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Electrek'
+      },
+      'author': 'Fred Lambert',
+      'title': 'Tesla unexpectedly ends contract at Giga Texas, letting go 82 people',
+      'description': 'Tesla has unexpectedly terminated a contractor’s contract at Gigafactory Texas, resulting in the layoff of 82 workers who were supporting the automaker’s production at the giant factory in Austin.\n\n\n\n more…',
+      'url': 'http://electrek.co/2025/08/31/tesla-ends-contract-giga-texas-layoffs/',
+      'urlToImage': 'https://i0.wp.com/electrek.co/wp-content/uploads/sites/3/2022/07/Tesla-Gigafactory-Texas-July-2022.jpg?resize=1200%2C628&quality=82&strip=all&ssl=1',
+      'publishedAt': '2025-08-31T17:48:40Z',
+      'content': 'Tesla has unexpectedly terminated a contractor’s contract at Gigafactory Texas, resulting in the layoff of 82 workers who were supporting the automaker’s production at the giant factory in Austin.\r\nM… [+1827 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Insurance Journal'
+      },
+      'author': 'Admin',
+      'title': 'Tesla, Musk Sued by Shareholders Over Robotaxi Claims',
+      'description': 'Elon Musk and Tesla were sued by shareholders who accused them of securities fraud for concealing the significant risk that the company’s self-driving vehicles, including the Robotaxi, were dangerous. The proposed class action was filed on Monday night, follo…',
+      'url': 'https://www.insurancejournal.com/news/national/2025/08/05/834619.htm',
+      'urlToImage': 'https://www.insurancejournal.com/app/uploads/2023/02/Tesla-Bigstock-scaled.jpg',
+      'publishedAt': '2025-08-05T15:58:43Z',
+      'content': 'Elon Musk and Tesla were sued by shareholders who accused them of securities fraud for concealing the significant risk that the company’s self-driving vehicles, including the Robotaxi, were dangerous… [+2159 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Aniket Verma',
+      'title': "Marjorie Taylor Greene Put Money In BlackRock's Bitcoin ETF This Year — Here's How Her Returns Stack Up Against Others In Congress",
+      'description': 'Rep. Marjorie Taylor Greene (R-Ga.) has added considerable Bitcoin (CRYPTO: BTC) exposure to her investment portfolio in 2025, making strategic purchases...',
+      'url': 'https://finance.yahoo.com/news/marjorie-taylor-greene-put-money-100105220.html',
+      'urlToImage': 'https://media.zenfs.com/en/benzinga_79/516987f44fa5329f29afc3c0c91fb36c',
+      'publishedAt': '2025-09-01T10:01:05Z',
+      'content': 'Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\r\nRep. Marjorie Taylor Greene (R-Ga.) has added considerable Bitcoin (CRYPTO: BTC) exposure to her … [+4540 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Rachel Metz and Kurt Wagner',
+      'title': 'Musk Tried to Enlist Zuckerberg to Help Finance Bid for OpenAI',
+      'description': 'OpenAI said Musk identified Zuckerberg, the chief executive officer of Meta Platforms Inc., as one of the people with whom he had communicated about...',
+      'url': 'https://finance.yahoo.com/news/musk-tried-enlist-zuckerberg-help-003711105.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/a0U7ElKhV_ihExEj9fJe7Q--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDA-/https://media.zenfs.com/en/bloomberg_holding_pen_162/deff06057c4bdbfe83cea708650114db',
+      'publishedAt': '2025-08-22T00:37:11Z',
+      'content': 'Mark Zuckerberg\r\n(Bloomberg) -- Elon Musk tried to enlist Mark Zuckerberg for his unsolicited bid to buy OpenAI this year, the startup said in a court filing.\r\nOpenAI said Musk identified Zuckerberg,… [+2117 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Bibhu Pattnaik',
+      'title': "Elon Musk's xAI To Simulate Software Giants Like Microsoft, Calling It 'Macrohard'",
+      'description': 'Elon Musk has announced plans to simulate software companies such as Microsoft Corporation (NASDAQ:MSFT) using artificial intelligence (AI). What Happened...',
+      'url': 'https://finance.yahoo.com/news/elon-musks-xai-simulate-software-184623629.html',
+      'urlToImage': 'https://media.zenfs.com/en/Benzinga/ffe3f8fb0cf418cefc148edbc6778763',
+      'publishedAt': '2025-08-23T18:46:23Z',
+      'content': 'Elon Musk\xa0has announced plans to simulate software companies such as\xa0Microsoft Corporation\xa0(NASDAQ:MSFT) using artificial intelligence (AI).\r\nWhat Happened: Musks AI firm,\xa0xAI, is said to be creating… [+1982 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'The Central News Agency 中央通訊社',
+      'title': '華航私菸案\u3000邱彰信出庭（2） (圖)',
+      'description': '華航前副總經理邱彰信（中）涉及華航菸品走私案，二審台灣高等法院8日開庭審理，圖為邱彰信步出法院時面對媒體未受訪。',
+      'url': 'https://tw.news.yahoo.com/%E8%8F%AF%E8%88%AA%E7%A7%81%E8%8F%B8%E6%A1%88-%E9%82%B1%E5%BD%B0%E4%BF%A1%E5%87%BA%E5%BA%AD-2-%E5%9C%96-053338155.html',
+      'urlToImage': 'https://media.zenfs.com/zh-tw/cna.com.tw/0a5e0cc2a7c95adb7469e028b158d35e',
+      'publishedAt': '2025-08-07T21:33:38Z',
+      'content': 'MoneyDJ 2025-08-07 10:59:18 (Tesla Inc.)(Elon Musk)(FSD) 6XFSD10 FSD9 Seeking AlphaFSDv13.2.9AI4(HW4)HW3v12.6.3 FSD Unsupervised2025FSD Unsupervised 63.62%319.9172920.78% (shutterstoc\r\nMoneydj 1'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ramish Cheema',
+      'title': 'Alphabet Inc. (GOOGL): “The Waymo Deal’s Good,’ Says Jim Cramer',
+      'description': 'We recently published 10 Stocks Jim Cramer Mentioned As He Talked About “Love Lost” Between Microsoft & OpenAI. Alphabet Inc. (NASDAQ:GOOGL) is one of the...',
+      'url': 'https://finance.yahoo.com/news/alphabet-inc-googl-waymo-deal-214758066.html',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/JOoTaqLgWsFkB0CJW.Ibiw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDE-/https://media.zenfs.com/en/insidermonkey.com/4fd5f9660ddf808ee8915bf26873abe6',
+      'publishedAt': '2025-08-09T21:47:58Z',
+      'content': 'We recently published 10 Stocks Jim Cramer Mentioned As He Talked About Love Lost Between Microsoft &amp; OpenAI. Alphabet Inc. (NASDAQ:GOOGL) is one of the stocks Jim Cramer recently discussed.\r\nAlp… [+2017 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Ricardo Pillai',
+      'title': 'Uber Technologies, Inc. (UBER): A Bull Case Theory',
+      'description': 'We came across a bullish thesis on Uber Technologies, Inc. on Disruptive analytics’ Substack by Magnus Ofstad. In this article, we will summarize the bulls’ ...',
+      'url': 'https://finance.yahoo.com/news/uber-technologies-inc-uber-bull-135439152.html',
+      'urlToImage': 'https://media.zenfs.com/en/insidermonkey.com/0f55011fce6f07cbffebb01f23a337c5',
+      'publishedAt': '2025-08-27T13:54:39Z',
+      'content': "We came across a\xa0bullish thesis\xa0on Uber Technologies, Inc. on Disruptive analytics Substack by Magnus Ofstad. In this article, we will summarize the bulls thesis on UBER. Uber Technologies, Inc.'s sh… [+2567 chars]"
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Eschatonblog.com'
+      },
+      'author': 'noreply@blogger.com (Atrios)',
+      'title': 'Do The Robot',
+      'description': "I know Elon's robots are 100% bullshit, but for anyone who thinks they're 90% bullshit: Automation and robots are nothing new. We have been very good at producing highly efficient machines for specific tasks. The point of a general purpose humanoid robot is t…",
+      'url': 'https://www.eschatonblog.com/2025/09/do-robot.html',
+      'urlToImage': None,
+      'publishedAt': '2025-09-02T15:30:00Z',
+      'content': "I know Elon's robots are 100% bullshit, but for anyone who thinks they're 90% bullshit:Automation and robots are nothing new. We have been very good at producing highly efficient machines for specifi… [+1050 chars]"
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Badar Shaikh',
+      'title': "Uber Drivers Fear For Safety As Platform Now Allows Cash Payments: 'We Have A Target On Our Head'",
+      'description': 'Drivers working with Uber Technologies Inc. (NYSE:UBER) have expressed concern as the ride-hailing platform officially begins accepting cash payments for...',
+      'url': 'https://finance.yahoo.com/news/uber-drivers-fear-safety-platform-203052043.html',
+      'urlToImage': 'https://media.zenfs.com/en/Benzinga/b1c7efdf9b211cf04a530809c87d5f19',
+      'publishedAt': '2025-08-29T20:30:52Z',
+      'content': 'Drivers working with Uber Technologies Inc. (NYSE:UBER) have expressed concern as the ride-hailing platform officially begins accepting cash payments for rides in the U.S.\r\nWith Uber offering cash pa… [+2281 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Barchart.com'
+      },
+      'author': 'Rich Asplund',
+      'title': 'Stocks Tumble on Higher Bond Yields',
+      'description': 'The S&P 500 Index ($SPX ) (SPY ) today is down by -1.26%, the Dow Jones Industrials Index ($DOWI ) (DIA ) is down by -1.23%, and the Nasdaq 100 Index ($IUXX ...',
+      'url': 'https://www.barchart.com/story/news/34542127/stocks-tumble-on-higher-bond-yields',
+      'urlToImage': 'https://s.yimg.com/ny/api/res/1.2/F_ZJDS12E4olt5iHV3X55A--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDA-/https://media.zenfs.com/en/barchart_com_477/fda4fa13493a27d0c8a4c56df32e0629',
+      'publishedAt': '2025-09-02T14:07:18Z',
+      'content': 'The\xa0S&amp;P 500 Index ($SPX) (SPY) today is down by -1.26%,\xa0the Dow Jones Industrials Index ($DOWI)\xa0(DIA) is down by -1.23%, and the\xa0Nasdaq 100 Index ($IUXX) (QQQ) is down by -1.38%. \xa0September E-min… [+7111 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Rg.ru'
+      },
+      'author': None,
+      'title': 'Миллиардер Эллисон находится в шаге от звания богатейшего человека в мире',
+      'description': 'Ларри Эллисон, сооснователь Oracle, на днях впервые поднялся на второе место в списке самых богатых людей мира по индексу Bloomberg - сразу за Илоном Маском.',
+      'url': 'https://rg.ru/2025/08/20/milliarder-ellison-nahoditsia-v-shage-ot-zvaniia-bogatejshego-cheloveka-v-mire.html',
+      'urlToImage': 'https://cdnstatic.rg.ru/uploads/images/2025/08/20/1549_07b.jpg',
+      'publishedAt': '2025-08-20T12:50:29Z',
+      'content': '80 , , , . , , , 45, 50 .\r\n , , Business Insider, , , . -, : , , .\r\nOracle - , , . , .\r\n 40% Oracle, - . Tesla Inc., , - . 2012 300 . . , , , XVI .\r\n , , 251,2 , . Oracle, .\r\n- . , , , . , , . Ampex,… [+214 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Yahoo Entertainment'
+      },
+      'author': 'Rimmi Singhi',
+      'title': "Can Tesla's New Model Y L Boost its Sales Volumes in China?",
+      'description': 'TSLA launches the six-seat Model Y L in China to regain ground as sales slip and competition from local players rises.',
+      'url': 'https://finance.yahoo.com/news/teslas-model-y-l-boost-121700379.html',
+      'urlToImage': 'https://media.zenfs.com/en/zacks.com/31bd29e54b1564eed55c540c698fcb76',
+      'publishedAt': '2025-08-19T12:17:00Z',
+      'content': 'Tesla TSLA is facing a slowdown in one of its most important markets China. The worlds biggest car market is in the middle of a brutal price war, and local players are giving global names a run for t… [+4842 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Electrek'
+      },
+      'author': 'Fred Lambert',
+      'title': 'Tesla is under NHTSA probe for not properly reporting crashes involving Autopilot and FSD',
+      'description': 'NHTSA announced that it has launched an investigation into Tesla for not correctly reporting crashes involving its Autopilot and Full Self-Driving systems.\n\n\n\n more…',
+      'url': 'http://electrek.co/2025/08/21/tesla-nhtsa-probe-not-properly-reporting-crashes-involving-autopilot-fsd/',
+      'urlToImage': 'https://i0.wp.com/electrek.co/wp-content/uploads/sites/3/2021/08/Tesla-Full-Self-Driving-Beta-Hero.jpg?resize=1200%2C628&quality=82&strip=all&ssl=1',
+      'publishedAt': '2025-08-21T14:46:48Z',
+      'content': 'NHTSA announced that it has launched an investigation into Tesla for not correctly reporting crashes involving its Autopilot and Full Self-Driving systems.\r\nThe National Highway Traffic Safety Admini… [+4176 chars]'
+    },
+    {
+      'source': {
+        'id': None,
+        'name': 'Forbes'
+      },
+      'author': 'Neil Winton, Senior Contributor, \n Neil Winton, Senior Contributor\n https://www.forbes.com/sites/neilwinton/',
+      'title': 'Returning European Vacationers In Their EVs Should Slow Down-Report',
+      'description': 'As Europeans return from vacations, electric vehicle owners may be worrying about hot weather and batteries. Geotab said EV drivers have more to worry about from speed.',
+      'url': 'https://www.forbes.com/sites/neilwinton/2025/08/19/returning-european-vacationers-in-their-evs-should-slow-down-report/',
+      'urlToImage': 'https://imageio.forbes.com/specials-images/imageserve/68a438d5c63ef25dd5c7568e/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds',
+      'publishedAt': '2025-08-19T13:19:52Z',
+      'content': 'Low battery warning light on black screen instrument panel of EV electric vehicle.\r\ngetty\r\nAs northern Europeans prepare for the big return from hot southern summer beach vacations, electric vehicle … [+3828 chars]'
+    }
+  ]
+}
